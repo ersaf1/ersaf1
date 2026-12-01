@@ -48,16 +48,6 @@ const ersaf = {
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| 🌍 **[Project One](https://github.com/USERNAME/project-one)** | Short description of what it does and why it's cool | `Next.js` `Tailwind` |
-| 🛍️ **[Project Two](https://github.com/USERNAME/project-two)** | Short description of what it does and why it's cool | `React` `TypeScript` |
-| 🎬 **[Project Three](https://github.com/USERNAME/project-three)** | Short description of what it does and why it's cool | `Vite` `Framer Motion` |
-
----
-
 ## 📌 Currently
 
 - 🔭 Building: *your current project*
@@ -69,7 +59,6 @@ const ersaf = {
 ## 🤝 Let's Connect
 
 📫 **Email:** [ersafrexx@gmail.com](mailto:ersafrexx@gmail.com)
-🌐 **Portfolio:** [your-portfolio.com](https://your-portfolio.com)
 
 <div align="center">
 
